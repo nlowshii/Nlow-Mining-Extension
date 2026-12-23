@@ -1,0 +1,8 @@
+{
+  "materials": {
+    "version": "1.0.0",
+    "nme_outline:entity_emissive_alpha": {
+      "depthFunc": "Always"
+    }
+  }
+}

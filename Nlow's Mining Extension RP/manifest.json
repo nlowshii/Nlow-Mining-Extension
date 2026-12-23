@@ -1,0 +1,47 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Nlow's Mining Extension [RP]",
+    "description": "A utility add-on",
+    "uuid": "acefde62-c42d-4d6e-9f9a-1ca03a3be32b",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ],
+    "pack_scope": "world"
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "178740ab-4fdd-4c36-a548-68209160f783",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "9e15617b-753c-478a-9e00-4b0a3af4e675",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "nlowshii"
+    ],
+    "product_type": "addon",
+    "license": "LGPL-3.0-only"
+  }
+}

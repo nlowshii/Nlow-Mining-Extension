@@ -1,0 +1,3823 @@
+{
+  "namespace": "hud",
+  "hud_content": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "nme_root@hud.nme_root": {}
+          }
+        ]
+      }
+    ]
+  },
+  "hud_title_text/title_frame/title": {
+    "modifications": [
+      {
+        "array_name": "bindings",
+        "operation": "insert_back",
+        "value": [
+          {
+            "binding_type": "view",
+            "source_property_name": "((#text - 'nvm:') = #text)",
+            "target_property_name": "#visible"
+          }
+        ]
+      }
+    ]
+  },
+  "hud_title_text/title_frame/title_background": {
+    "bindings": [
+      {
+        "binding_name": "#hud_title_text_string",
+        "binding_type": "global"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "((#hud_title_text_string - 'nvm:') = #hud_title_text_string)",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "nme_root": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "layer": 30,
+    "controls": [
+      {
+        "toggle_1": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -8
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.t1.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_1",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_1",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "toggle_2": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -8
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.t2.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_2",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_2",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "toggle_3": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -8
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.t3.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_3",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_3",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "toggle_4": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -8
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.t4.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_4",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_4",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "toggle_5": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -8
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.t5.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_5",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_5",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "toggle_6": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -8
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.t6.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_6",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_6",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "toggle_7": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -8
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.t7.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_7",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_7",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "toggle_8": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -8
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.t8.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_8",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_8",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "toggle_9": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -8
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.t9.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_9",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_9",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_v_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "mode_1": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -36
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.k1.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_1",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_1",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "mode_2": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -36
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.k2.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_2",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_2",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "mode_3": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -36
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.k3.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_3",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_3",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "mode_4": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -36
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.k4.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_4",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_4",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "mode_5": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -36
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.k5.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_5",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_5",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "mode_6": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -36
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.k6.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_6",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_6",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "mode_7": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -36
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.k7.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_7",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_7",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "mode_8": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -36
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.k8.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_8",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_8",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "mode_9": {
+          "type": "panel",
+          "size": [
+            24,
+            23
+          ],
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "offset": [
+            116,
+            -36
+          ],
+          "layer": 10,
+          "bindings": [
+            {
+              "binding_name": "#hud_title_text_string",
+              "binding_name_override": "#t",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(not ((#t - '.k9.') = #t))",
+              "target_property_name": "#visible"
+            }
+          ],
+          "controls": [
+            {
+              "button": {
+                "type": "button",
+                "size": [
+                  "100%",
+                  "100%"
+                ],
+                "prevent_touch_input": true,
+                "focus_enabled": false,
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.slot_9",
+                    "mapping_type": "pressed",
+                    "button_up_right_of_first_refusal": true
+                  },
+                  {
+                    "from_button_id": "button.menu_ok",
+                    "to_button_id": "button.slot_9",
+                    "mapping_type": "focused"
+                  }
+                ],
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "controls": [
+                  {
+                    "default": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "hover": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.65
+                    }
+                  },
+                  {
+                    "pressed": {
+                      "type": "image",
+                      "texture": "textures/nme/ui/btn_m_pressed",
+                      "size": [
+                        "100%",
+                        "100%"
+                      ],
+                      "layer": 1,
+                      "alpha": 0.85
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "nme_preview_label": {
+          "type": "stack_panel",
+          "orientation": "vertical",
+          "anchor_from": "center",
+          "anchor_to": "left_middle",
+          "offset": [
+            6,
+            14
+          ],
+          "layer": 20,
+          "controls": [
+            {
+              "count_1": {
+                "type": "label",
+                "text": "1 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c1.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_2": {
+                "type": "label",
+                "text": "2 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c2.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_3": {
+                "type": "label",
+                "text": "3 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c3.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_4": {
+                "type": "label",
+                "text": "4 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c4.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_5": {
+                "type": "label",
+                "text": "5 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c5.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_6": {
+                "type": "label",
+                "text": "6 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c6.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_7": {
+                "type": "label",
+                "text": "7 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c7.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_8": {
+                "type": "label",
+                "text": "8 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c8.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_9": {
+                "type": "label",
+                "text": "9 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c9.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_10": {
+                "type": "label",
+                "text": "10 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c10.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_11": {
+                "type": "label",
+                "text": "11 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c11.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_12": {
+                "type": "label",
+                "text": "12 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c12.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_13": {
+                "type": "label",
+                "text": "13 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c13.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_14": {
+                "type": "label",
+                "text": "14 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c14.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_15": {
+                "type": "label",
+                "text": "15 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c15.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_16": {
+                "type": "label",
+                "text": "16 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c16.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_17": {
+                "type": "label",
+                "text": "17 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c17.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_18": {
+                "type": "label",
+                "text": "18 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c18.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_19": {
+                "type": "label",
+                "text": "19 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c19.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_20": {
+                "type": "label",
+                "text": "20 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c20.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_21": {
+                "type": "label",
+                "text": "21 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c21.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_22": {
+                "type": "label",
+                "text": "22 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c22.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_23": {
+                "type": "label",
+                "text": "23 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c23.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_24": {
+                "type": "label",
+                "text": "24 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c24.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_25": {
+                "type": "label",
+                "text": "25 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c25.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_26": {
+                "type": "label",
+                "text": "26 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c26.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_27": {
+                "type": "label",
+                "text": "27 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c27.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_28": {
+                "type": "label",
+                "text": "28 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c28.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_29": {
+                "type": "label",
+                "text": "29 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c29.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_30": {
+                "type": "label",
+                "text": "30 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c30.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_31": {
+                "type": "label",
+                "text": "31 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c31.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_32": {
+                "type": "label",
+                "text": "32 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c32.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_33": {
+                "type": "label",
+                "text": "33 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c33.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_34": {
+                "type": "label",
+                "text": "34 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c34.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_35": {
+                "type": "label",
+                "text": "35 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c35.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_36": {
+                "type": "label",
+                "text": "36 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c36.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_37": {
+                "type": "label",
+                "text": "37 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c37.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_38": {
+                "type": "label",
+                "text": "38 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c38.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_39": {
+                "type": "label",
+                "text": "39 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c39.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_40": {
+                "type": "label",
+                "text": "40 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c40.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_41": {
+                "type": "label",
+                "text": "41 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c41.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_42": {
+                "type": "label",
+                "text": "42 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c42.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_43": {
+                "type": "label",
+                "text": "43 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c43.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_44": {
+                "type": "label",
+                "text": "44 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c44.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_45": {
+                "type": "label",
+                "text": "45 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c45.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_46": {
+                "type": "label",
+                "text": "46 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c46.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_47": {
+                "type": "label",
+                "text": "47 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c47.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_48": {
+                "type": "label",
+                "text": "48 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c48.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_49": {
+                "type": "label",
+                "text": "49 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c49.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_50": {
+                "type": "label",
+                "text": "50 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c50.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_51": {
+                "type": "label",
+                "text": "51 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c51.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_52": {
+                "type": "label",
+                "text": "52 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c52.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_53": {
+                "type": "label",
+                "text": "53 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c53.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_54": {
+                "type": "label",
+                "text": "54 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c54.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_55": {
+                "type": "label",
+                "text": "55 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c55.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_56": {
+                "type": "label",
+                "text": "56 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c56.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_57": {
+                "type": "label",
+                "text": "57 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c57.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_58": {
+                "type": "label",
+                "text": "58 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c58.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_59": {
+                "type": "label",
+                "text": "59 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c59.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_60": {
+                "type": "label",
+                "text": "60 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c60.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_61": {
+                "type": "label",
+                "text": "61 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c61.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_62": {
+                "type": "label",
+                "text": "62 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c62.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_63": {
+                "type": "label",
+                "text": "63 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c63.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "count_64": {
+                "type": "label",
+                "text": "64 Blocks Selected",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.c64.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "mode_name_1": {
+                "type": "label",
+                "text": "Tunnel",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.mm1.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "mode_name_2": {
+                "type": "label",
+                "text": "Area",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.mm2.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "mode_name_3": {
+                "type": "label",
+                "text": "Staircase Up",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.mm3.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            },
+            {
+              "mode_name_4": {
+                "type": "label",
+                "text": "Staircase Down",
+                "font_size": "small",
+                "color": [
+                  1,
+                  1,
+                  1
+                ],
+                "shadow": true,
+                "layer": 2,
+                "bindings": [
+                  {
+                    "binding_name": "#hud_title_text_string",
+                    "binding_name_override": "#t",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not ((#t - '.mm4.') = #t))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "size": [
+                  "100%",
+                  "default"
+                ]
+              }
+            }
+          ],
+          "size": [
+            200,
+            40
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Nlow's Mining Extension [BP]",
+    "description": "A utility add-on",
+    "uuid": "9e15617b-753c-478a-9e00-4b0a3af4e675",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "221b9434-3bad-47ac-aa9b-422dbc350e8b",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/nlw.js",
+      "uuid": "5c93a436-5b5c-4729-9f7b-3714b506cea9",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.8.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.1.0"
+    },
+    {
+      "uuid": "acefde62-c42d-4d6e-9f9a-1ca03a3be32b",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "nlowshii"
+    ],
+    "product_type": "addon",
+    "license": "LGPL-3.0-only"
+  }
+}

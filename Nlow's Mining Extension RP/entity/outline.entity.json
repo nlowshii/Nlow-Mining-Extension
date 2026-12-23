@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "nvm:outline",
+      "materials": {
+        "default": "nme_outline"
+      },
+      "textures": {
+        "default": "textures/nme/entity/outline"
+      },
+      "geometry": {
+        "default": "geometry.nme_outline"
+      },
+      "render_controllers": [
+        "controller.render.nme_outline"
+      ]
+    }
+  }
+}
