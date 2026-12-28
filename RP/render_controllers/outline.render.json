@@ -1,0 +1,73 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.nme_outline": {
+      "ignore_lighting": true,
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "part_visibility": [
+        {
+          "e0": "math.mod(math.floor(q.property('nvm:edges') / 1), 2)"
+        },
+        {
+          "e1": "math.mod(math.floor(q.property('nvm:edges') / 2), 2)"
+        },
+        {
+          "e2": "math.mod(math.floor(q.property('nvm:edges') / 4), 2)"
+        },
+        {
+          "e3": "math.mod(math.floor(q.property('nvm:edges') / 8), 2)"
+        },
+        {
+          "e4": "math.mod(math.floor(q.property('nvm:edges') / 16), 2)"
+        },
+        {
+          "e5": "math.mod(math.floor(q.property('nvm:edges') / 32), 2)"
+        },
+        {
+          "e6": "math.mod(math.floor(q.property('nvm:edges') / 64), 2)"
+        },
+        {
+          "e7": "math.mod(math.floor(q.property('nvm:edges') / 128), 2)"
+        },
+        {
+          "e8": "math.mod(math.floor(q.property('nvm:edges') / 256), 2)"
+        },
+        {
+          "e9": "math.mod(math.floor(q.property('nvm:edges') / 512), 2)"
+        },
+        {
+          "e10": "math.mod(math.floor(q.property('nvm:edges') / 1024), 2)"
+        },
+        {
+          "e11": "math.mod(math.floor(q.property('nvm:edges') / 2048), 2)"
+        }
+      ],
+      "is_hurt_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "on_fire_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "overlay_color": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      }
+    }
+  }
+}

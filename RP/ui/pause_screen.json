@@ -1,0 +1,6 @@
+{
+  "namespace": "pause",
+  "pause_screen": {
+    "$additional_screen_content": "hud.pause_settings_root"
+  }
+}
